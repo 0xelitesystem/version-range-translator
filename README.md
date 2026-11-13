@@ -135,4 +135,4 @@ No third-party code is bundled. Each column's behaviour was reimplemented in Jav
 
 ## License
 
-MIT. Copyright (c) 2026 0xelitesystem.
+MIT. Copyright (c) 2026 RBL Industries LLC.
